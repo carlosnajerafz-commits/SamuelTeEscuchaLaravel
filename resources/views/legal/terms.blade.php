@@ -5,18 +5,16 @@
 .terms-page { max-width: 900px; margin: 0 auto; overflow-wrap: anywhere; }
 .terms-page h2 { margin-top: 2rem; font-size: 1.2rem; }
 .terms-page p { line-height: 1.75; }
-.terms-page__draft { padding: 1rem; border-left: 4px solid #582130; background: #fff3cd; }
 </style>
 @endpush
 @section('content')
 <article class="legal-page terms-page">
 <h1>Términos y condiciones</h1>
-<p class="terms-page__draft"><strong>Borrador para revisión del titular.</strong> Versión 0.1, preparada el 26 de noviembre de 2026. Pendiente de aprobación jurídica; los campos entre corchetes deben completarse antes de su publicación definitiva. Este texto todavía no está vigente.</p>
+
 <h2>1. IDENTIDAD DEL OPERADOR Y CONTACTO</h2>
 <p>Samuel Te Escucha, disponible en https://samuelteescucha.com/, es una plataforma de atenci&#243;n ciudadana que facilita el registro y seguimiento de gestiones, quejas, solicitudes de citas, apoyos y actividades del Comedor Solidario.</p>
-<p>Su operaci&#243;n y la atenci&#243;n de las solicitudes corresponden a [DENOMINACI&#211;N JUR&#205;DICA COMPLETA DE LA ENTIDAD O PERSONA RESPONSABLE], en adelante “el Operador”, con domicilio en [DOMICILIO COMPLETO] y car&#225;cter de [ENTIDAD P&#218;BLICA Y ADSCRIPCI&#211;N / PERSONA F&#205;SICA O MORAL PRIVADA]. La denominaci&#243;n “Samuel Te Escucha” identifica la plataforma y no sustituye la identificaci&#243;n jur&#237;dica del Operador.</p>
-<p>Canales de atenci&#243;n general:<br>• Tel&#233;fono y WhatsApp: 55 2172 4723.<br>• Correo institucional: [CORREO DE ATENCI&#211;N].<br>• Horario de atenci&#243;n: [D&#205;AS, HORARIO Y ZONA HORARIA].</p>
-<p>El cr&#233;dito “Desarrollado por Gestionity” identifica a la empresa desarrolladora. Por s&#237; mismo no la designa responsable de resolver solicitudes, otorgar apoyos o tratar los datos por cuenta propia. Sus obligaciones tecnol&#243;gicas y de tratamiento de informaci&#243;n deber&#225;n determinarse en los instrumentos jur&#237;dicos que correspondan.</p>
+<p>Su operaci&#243;n y la atenci&#243;n de las solicitudes corresponden a la Oficina de Atenci&#243;n Ciudadana del Diputado Samuel Hern&#225;ndez Cruz, atendida por su equipo de trabajo, en adelante “el Operador”, con domicilio en el Distrito XXXIII del Estado de M&#233;xico, cuya ubicaci&#243;n puede consultarse en <a href="https://maps.app.goo.gl/pS8VFPf7iK7U2AzM6" target="_blank" rel="noopener noreferrer">Google Maps</a>. La denominaci&#243;n “Samuel Te Escucha” identifica la plataforma y no sustituye la identificaci&#243;n del Operador.</p>
+<p>Canales de atenci&#243;n general:<br>• Tel&#233;fono y WhatsApp: 55 2172 4723.<br>• Atenci&#243;n presencial en la ubicaci&#243;n indicada, en los d&#237;as y horarios publicados en la plataforma para cada servicio.</p>
 <h2>2. OBJETO Y ALCANCE</h2>
 <p>Estas condiciones regulan el uso de las funciones digitales de la plataforma. Las convocatorias, requisitos y reglas de cada servicio deber&#225;n estar disponibles antes del env&#237;o de una solicitud y complementar&#225;n estas condiciones &#250;nicamente dentro de su &#225;mbito.</p>
 <p>El registro de una solicitud permite iniciar su revisi&#243;n; no implica por s&#237; mismo la aprobaci&#243;n de un apoyo, la confirmaci&#243;n de una cita, la asignaci&#243;n de un lugar ni una resoluci&#243;n favorable. La atenci&#243;n depende de la competencia del Operador, los requisitos aplicables y, cuando corresponda, la disponibilidad informada.</p>
@@ -63,18 +61,18 @@
 <p>El acceso administrativo est&#225; reservado a personal autorizado. Las credenciales son individuales, no deben compartirse y deben utilizarse exclusivamente para las funciones asignadas. Cada persona deber&#225; cerrar sesi&#243;n al terminar, especialmente en equipos compartidos, y reportar accesos sospechosos.</p>
 <p>El Operador deber&#225; administrar los permisos y revocar oportunamente accesos cuando cambien las funciones o termine la autorizaci&#243;n. Las obligaciones internas del personal y de los proveedores deber&#225;n desarrollarse adicionalmente en pol&#237;ticas y contratos adecuados; estos t&#233;rminos p&#250;blicos no los sustituyen.</p>
 <h2>13. DATOS PERSONALES Y CONFIDENCIALIDAD</h2>
-<p>El tratamiento de datos se regir&#225; por el Aviso de Privacidad disponible en [URL DEFINITIVA DEL AVISO DE PRIVACIDAD], que deber&#225; identificar al responsable, las finalidades, las transferencias que correspondan y los medios para ejercer derechos.</p>
+<p>El tratamiento de datos se regir&#225; por el Aviso de Privacidad disponible en <a href="{{ route('privacy') }}">{{ route('privacy') }}</a>, que deber&#225; identificar al responsable, las finalidades, las transferencias que correspondan y los medios para ejercer derechos.</p>
 <p>El Operador deber&#225; solicitar &#250;nicamente los datos necesarios y adoptar medidas de seguridad acordes con su tratamiento. La informaci&#243;n sobre salud, vulnerabilidad u otras categor&#237;as protegidas exige revisar su necesidad y fundamento, adem&#225;s de obtener los consentimientos que legalmente correspondan.</p>
 <p>La entrega de documentos no autoriza su publicaci&#243;n abierta, su uso publicitario ni su aprovechamiento pol&#237;tico-electoral. El acceso por personal o proveedores deber&#225; limitarse a lo necesario para sus funciones y estar sujeto a obligaciones de confidencialidad y seguridad.</p>
 <p>La conservaci&#243;n y eliminaci&#243;n de expedientes se determinar&#225; conforme a las finalidades, obligaciones legales y disposiciones archiv&#237;sticas aplicables. La cancelaci&#243;n de una solicitud no implica autom&#225;ticamente la eliminaci&#243;n inmediata de todo registro, ni autoriza su conservaci&#243;n indefinida.</p>
 <p>Los derechos de acceso, rectificaci&#243;n, cancelaci&#243;n y oposici&#243;n, as&#237; como los dem&#225;s que correspondan, se ejercer&#225;n por los mecanismos precisados en el Aviso de Privacidad. Este documento no modifica sus plazos legales ni condiciona su ejercicio a aceptar nuevas condiciones.</p>
 <h2>14. COMUNICACIONES, ASISTENTE AUTOMATIZADO Y ENLACES</h2>
-<p>El tel&#233;fono, correo y otros medios proporcionados podr&#225;n utilizarse para atender la solicitud conforme al Aviso de Privacidad. Las comunicaciones promocionales o ajenas a esa atenci&#243;n requerir&#225;n una base v&#225;lida y, cuando corresponda, una decisi&#243;n separada y opcional de la persona.</p>
+<p>El tel&#233;fono y otros medios de contacto proporcionados podr&#225;n utilizarse para atender la solicitud conforme al Aviso de Privacidad. Las comunicaciones promocionales o ajenas a esa atenci&#243;n requerir&#225;n una base v&#225;lida y, cuando corresponda, una decisi&#243;n separada y opcional de la persona.</p>
 <p>La informaci&#243;n del asistente automatizado tiene car&#225;cter orientativo y puede contener errores. No sustituye confirmaciones del personal competente, resoluciones oficiales ni asesor&#237;a profesional. Las dudas sobre requisitos, citas o decisiones deber&#225;n poder aclararse por los canales de atenci&#243;n.</p>
 <p>Las comunicaciones mediante redes sociales o WhatsApp utilizan servicios de terceros con sus propias condiciones. El Operador deber&#225; evitar solicitar por ellos documentaci&#243;n innecesaria y ofrecer el canal adecuado cuando la informaci&#243;n requiera especial protecci&#243;n.</p>
 <p>Los enlaces externos no significan que el Operador controle todos sus contenidos ni que sus condiciones sustituyan las del sitio externo. Los archivos aportados para una gesti&#243;n no podr&#225;n utilizarse para entrenar sistemas de inteligencia artificial por el solo hecho de aceptar estos t&#233;rminos.</p>
 <h2>15. CONTENIDOS Y PROPIEDAD INTELECTUAL</h2>
-<p>Los derechos sobre dise&#241;os, marcas, software y dem&#225;s contenidos corresponder&#225;n a sus titulares leg&#237;timos, de acuerdo con las licencias y contratos aplicables. El cr&#233;dito a Gestionity no determina por s&#237; solo la titularidad del software ni de los materiales del sitio.</p>
+<p>Los derechos sobre dise&#241;os, marcas, software y dem&#225;s contenidos corresponder&#225;n a sus titulares leg&#237;timos, de acuerdo con las licencias y contratos aplicables.</p>
 <p>Las personas conservan los derechos que tengan sobre los documentos e im&#225;genes que aporten. Su entrega permite utilizarlos exclusivamente en la medida necesaria y l&#237;cita para atender la solicitud, sin constituir una cesi&#243;n general de derechos ni autorizaci&#243;n de explotaci&#243;n comercial.</p>
 <p>Esta cl&#225;usula no limita el acceso a informaci&#243;n p&#250;blica ni los usos permitidos por la legislaci&#243;n aplicable.</p>
 <h2>16. DISPONIBILIDAD Y RESPONSABILIDAD</h2>
@@ -91,7 +89,7 @@
 <p>Las dudas o inconformidades sobre el funcionamiento del sitio podr&#225;n presentarse a trav&#233;s de los canales del apartado 1, procurando incluir el folio y una descripci&#243;n del problema, sin remitir contrase&#241;as ni informaci&#243;n innecesaria.</p>
 <p>La atenci&#243;n interna no ser&#225; requisito para ejercer un recurso, presentar una denuncia o acudir a la autoridad competente cuando la ley no lo exija. Estas condiciones se interpretar&#225;n conforme al marco jur&#237;dico mexicano que resulte aplicable a la naturaleza del Operador y del servicio. No se impone arbitraje obligatorio ni renuncia al fuero o a los medios de defensa legalmente disponibles.</p>
 <p>Si una disposici&#243;n resultara inaplicable, las dem&#225;s subsistir&#225;n en cuanto puedan operar v&#225;lidamente sin ella. En todo caso prevalecer&#225;n las disposiciones legales obligatorias.</p>
-<p>Fecha de entrada en vigor: [COMPLETAR TRAS LA APROBACI&#211;N].<br>Versi&#243;n p&#250;blica aprobada: [IDENTIFICADOR].</p>
+<p>Fecha de entrada en vigor: 1 de diciembre de 2026.<br>Versi&#243;n: 1.0.</p>
 <p><a href="{{ route('privacy') }}">Consultar el Aviso de privacidad</a></p>
 </article>
 @endsection
