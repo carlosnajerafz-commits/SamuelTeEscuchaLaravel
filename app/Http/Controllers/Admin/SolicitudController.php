@@ -71,9 +71,9 @@ class SolicitudController extends Controller
         $record = $definition['model']::findOrFail($id);
         $path = $record->evidencia_path ?? $record->ine_path;
         abort_unless(is_string($path), 404);
-        if (preg_match('~^evidencias/[A-Za-z0-9_-]+\.(jpg|jpeg|png|webp)$~i', $path)) {
+        if (preg_match('~^evidencias/[A-Za-z0-9_.-]+\.(jpg|jpeg|png|webp)$~i', $path)) {
             $absolute = Storage::disk('local')->path($path);
-        } elseif (preg_match('~^uploads/[A-Za-z0-9_-]+\.(jpg|jpeg|png|webp)$~i', $path) && config('samuel.legacy_uploads')) {
+        } elseif (preg_match('~^uploads/[A-Za-z0-9_.-]+\.(jpg|jpeg|png|webp)$~i', $path) && config('samuel.legacy_uploads')) {
             $absolute = rtrim(config('samuel.legacy_uploads'), '/\\').DIRECTORY_SEPARATOR.basename($path);
         } else {
             abort(404);

@@ -2,7 +2,7 @@
 #  Samuel Te Escucha — imagen de producción (Laravel 13 / PHP 8.3)
 # ============================================================
 
-FROM php:8.3-apache
+FROM php:8.4-apache
 
 # --- Extensiones de PHP que necesita Laravel con PostgreSQL ---
 RUN apt-get update \
