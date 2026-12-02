@@ -1,0 +1,60 @@
+# ============================================================
+#  Samuel Te Escucha — Laravel en producción
+#
+#  Traefik corre en modo host en este servidor, así que NO hay
+#  red externa a la que unirse: alcanza a los contenedores por
+#  su IP de puente, igual que hace con el proyecto viejo.
+#
+#  FASE 1 (pruebas):     el sitio responde en http://177.7.43.35:8080
+#                        El sitio viejo sigue intacto en el dominio.
+#  FASE 2 (producción):  descomenta las etiquetas de Traefik,
+#                        quita el bloque "ports" y apaga el viejo.
+# ============================================================
+
+services:
+
+  app:
+    build: .
+    container_name: samuel_laravel_app
+    env_file: .env
+    depends_on:
+      db:
+        condition: service_healthy
+
+    # --- FASE 1: puerto directo para probar sin tocar el dominio ---
+    ports:
+      - "8080:80"
+
+    # --- FASE 2: quita el bloque "ports" de arriba y descomenta esto ---
+    # labels:
+    #   - "traefik.enable=true"
+    #   - "traefik.http.routers.samuel.rule=Host(`samuelteescucha.com`)"
+    #   - "traefik.http.routers.samuel.entrypoints=websecure"
+    #   - "traefik.http.routers.samuel.tls=true"
+    #   - "traefik.http.services.samuel.loadbalancer.server.port=80"
+
+    volumes:
+      # Los documentos de los ciudadanos viven fuera del contenedor,
+      # así sobreviven a cada reconstrucción de la imagen.
+      - documentos:/var/www/html/storage/app/private
+    restart: unless-stopped
+
+  db:
+    image: postgres:16
+    container_name: samuel_laravel_db
+    environment:
+      POSTGRES_DB: ${DB_DATABASE}
+      POSTGRES_USER: ${DB_USERNAME}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - datos_laravel:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+volumes:
+  datos_laravel:
+  documentos:
